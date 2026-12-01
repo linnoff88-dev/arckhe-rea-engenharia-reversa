@@ -1,116 +1,103 @@
-ï»¿# rea-engenharia-reversa
+# rea-engenharia-reversa
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+[![Engenharia reversa com IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/)
 
+**🇧🇷 Português · [🇺🇸 English](README.en.md) · [🇪🇸 Español](README.es.md)**
 
-[![Engenharia reversa com IA](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+Guia em português sobre o **REA (Reverse Engineer Anything)**, a ferramenta aberta que dá ao seu agente de IA (Claude Code, Codex, Cursor, Gemini…) as ferramentas de engenharia reversa. Reúne os links, explica a tecnologia em linguagem simples, traz uma avaliação honesta de para quem isso é útil e um teste feito aqui. Os repositórios citados são de terceiros: este repo só organiza e explica.
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· PortuguêÂªs êÂ· [ê°Å¸â¡Âºê°Å¸â¡Â¸ English](README.en.md) êÂ· [ê°Å¸â¡Âªê°Å¸â¡Â¸ EspaêÂ±ol](README.es.md)**
+## 🎬 Vídeo
 
-Guia em portuguêÂªs sobre o **REA (Reverse Engineer Anything)**, a ferramenta aberta que dêÂ¡ ao seu agente de IA (Claude Code, Codex, Cursor, Geminiê¢â¬Â¦) as ferramentas de engenharia reversa. ReêÂºne os links, explica a tecnologia em linguagem simples, traz uma avaliaêÂ§êÂ£o honesta de para quem isso êÂ© êÂºtil e um teste feito aqui. Os repositêÂ³rios citados sêÂ£o de terceiros: este repo sêÂ³ organiza e explica.
+- **[Lê o app, não o servidor](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/videos/#servidor)**: por que o REA lê o app do banco e não mexe na conta, o que vaza e a regra (1min36) · [reel](https://www.youtube.com/shorts/Wz1XZyEyFI8)
+- **[REA por dentro (técnico)](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/videos/#tecnico)**: por que funciona, arquitetura, evidência, o teste antes e depois na 6.4.0 e os limites.
+- **[REA na prática](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/videos/#na-pratica)**: clone um app em 4 passos (2 min) · [reel](https://www.youtube.com/shorts/B9D1phZJXWM)
+- **[REA, a IA que faz engenharia reversa](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/videos/#completo)** (6 min, capítulos e legendas)
+- No YouTube: [dá pra clonar o app que você usa](https://www.youtube.com/watch?v=dwxV0xXdElk) · [recria quase qualquer app?](https://www.youtube.com/watch?v=QQFhiUch0kk) · reels [1](https://www.youtube.com/shorts/eTgtEf5bnvU) [2](https://www.youtube.com/shorts/Hlmma9RB-UM) [3](https://www.youtube.com/shorts/HwbWFVrWC4w) [4](https://www.youtube.com/shorts/QWLSY0LfUAY)
 
-## ê°Å¸Å½Â¬ VêÂ­deo
+## 📖 Guia de uso
 
-- **[LêÂª o app, nêÂ£o o servidor](https://linnoff88-dev.github.io/arckhe-/videos/#servidor)**: por que o REA lêÂª o app do banco e nêÂ£o mexe na conta, o que vaza e a regra (1min36) êÂ· [reel](https://www.youtube.com/shorts/Wz1XZyEyFI8)
-- **[REA por dentro (têÂ©cnico)](https://linnoff88-dev.github.io/arckhe-/videos/#tecnico)**: por que funciona, arquitetura, evidêÂªncia, o teste antes e depois na 6.4.0 e os limites.
-- **[REA na prêÂ¡tica](https://linnoff88-dev.github.io/arckhe-/videos/#na-pratica)**: clone um app em 4 passos (2 min) êÂ· [reel](https://www.youtube.com/shorts/B9D1phZJXWM)
-- **[REA, a IA que faz engenharia reversa](https://linnoff88-dev.github.io/arckhe-/videos/#completo)** (6 min, capêÂ­tulos e legendas)
-- No YouTube: [dêÂ¡ pra clonar o app que vocêÂª usa](https://www.youtube.com/watch?v=dwxV0xXdElk) êÂ· [recria quase qualquer app?](https://www.youtube.com/watch?v=QQFhiUch0kk) êÂ· reels [1](https://www.youtube.com/shorts/eTgtEf5bnvU) [2](https://www.youtube.com/shorts/Hlmma9RB-UM) [3](https://www.youtube.com/shorts/HwbWFVrWC4w) [4](https://www.youtube.com/shorts/QWLSY0LfUAY)
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/**
 
-## ê°Å¸ââ Guia de uso
+## O que é
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
-
-## O que êÂ©
-
-Engenharia reversa êÂ© descobrir como um programa funciona olhando sêÂ³ o executêÂ¡vel, sem o cêÂ³digo-fonte. O REA (Reverse Engineer Anything) êÂ© uma ferramenta aberta que liga o seu agente de IA a descompiladores como o Ghidra, da NSA, e devolve as conclusêÂµes com a prova e os limites de cada uma. Serve para desenvolvedores, gente de seguranêÂ§a e quem estuda software. Para usar, vocêÂª precisa de Node.js e de um agente de IA no terminal.
+Engenharia reversa é descobrir como um programa funciona olhando só o executável, sem o código-fonte. O REA (Reverse Engineer Anything) é uma ferramenta aberta que liga o seu agente de IA a descompiladores como o Ghidra, da NSA, e devolve as conclusões com a prova e os limites de cada uma. Serve para desenvolvedores, gente de segurança e quem estuda software. Para usar, você precisa de Node.js e de um agente de IA no terminal.
 
 ## Em 4 frases
 
-- **Engenharia reversa** êÂ© entender como um programa funciona olhando sêÂ³ o executêÂ¡vel, sem o cêÂ³digo-fonte.
-- O **Ghidra** (da NSA, grêÂ¡tis), o **Hopper** e o **IDA Pro** sempre fizeram isso, mas exigiam dias ou semanas de especialista.
-- O **REA** êÂ© um servidor **MCP**: uma ponte entre o seu agente e esses programas. O agente pede "abre esse binêÂ¡rio", "quem chama essa funêÂ§êÂ£o?", e recebe pseudocêÂ³digo, assembly e ligaêÂ§êÂµes, **com evidêÂªncia, limites e o que ficou sem resposta**.
-- Tudo roda **na sua mêÂ¡quina**; o programa analisado nêÂ£o êÂ© enviado.
+- **Engenharia reversa** é entender como um programa funciona olhando só o executável, sem o código-fonte.
+- O **Ghidra** (da NSA, grátis), o **Hopper** e o **IDA Pro** sempre fizeram isso, mas exigiam dias ou semanas de especialista.
+- O **REA** é um servidor **MCP**: uma ponte entre o seu agente e esses programas. O agente pede "abre esse binário", "quem chama essa função?", e recebe pseudocódigo, assembly e ligações, **com evidência, limites e o que ficou sem resposta**.
+- Tudo roda **na sua máquina**; o programa analisado não é enviado.
 
 ## Links
 
-| Projeto | O que êÂ© | LicenêÂ§a |
+| Projeto | O que é | Licença |
 |---|---|---|
-| [morluto/rea](https://github.com/morluto/rea) | O REA: MCP + CLI de engenharia reversa para agentes (TypeScript, ~144 mil estrelas, versêÂ£o 6.4.0 em 12/10/2026) | MIT |
-| [rea.tools](https://rea.tools/) | Site oficial: guias ilustrados e casos reais | ê¢â¬â |
+| [morluto/rea](https://github.com/morluto/rea) | O REA: MCP + CLI de engenharia reversa para agentes (TypeScript, ~144 mil estrelas, versão 6.4.0 em 12/10/2026) | MIT |
+| [rea.tools](https://rea.tools/) | Site oficial: guias ilustrados e casos reais | — |
 | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Ghidra, o descompilador gratuito da NSA (Java, ~82 mil estrelas, 12.1.4) | Apache-2.0 |
-| [N0zoM1z0/dx-ball](https://github.com/N0zoM1z0/dx-ball) | ReconstruêÂ§êÂ£o do jogo DX-Ball 1.07 em C/C++ com REA + Ghidra, testada byte a byte | MIT |
-| [N0zoM1z0/th04](https://github.com/N0zoM1z0/th04) | ReconstruêÂ§êÂ£o do Touhou 4 (PC-98, DOS 16 bits) | MIT |
-| [storytold/photocraft](https://github.com/storytold/photocraft) | PhotoCraft: Photoshop refeito do zero em Rust, *clean room* (nêÂ£o usa o REA) | MIT / Apache-2.0 |
-| [storytold/filmcraft](https://github.com/storytold/filmcraft) êÂ· [lightcraft](https://github.com/storytold/lightcraft) êÂ· [artcraft](https://github.com/storytold/artcraft) | Premiere, Lightroom e a suêÂ­te ArtCraft, mesmo mêÂ©todo | Apache-2.0 |
-| [SRE-Bench (Columbia)](https://daplab.cs.columbia.edu/projects/sre-bench/) | Benchmark de agentes em engenharia reversa de binêÂ¡rios protegidos | ê¢â¬â |
+| [N0zoM1z0/dx-ball](https://github.com/N0zoM1z0/dx-ball) | Reconstrução do jogo DX-Ball 1.07 em C/C++ com REA + Ghidra, testada byte a byte | MIT |
+| [N0zoM1z0/th04](https://github.com/N0zoM1z0/th04) | Reconstrução do Touhou 4 (PC-98, DOS 16 bits) | MIT |
+| [storytold/photocraft](https://github.com/storytold/photocraft) | PhotoCraft: Photoshop refeito do zero em Rust, *clean room* (não usa o REA) | MIT / Apache-2.0 |
+| [storytold/filmcraft](https://github.com/storytold/filmcraft) · [lightcraft](https://github.com/storytold/lightcraft) · [artcraft](https://github.com/storytold/artcraft) | Premiere, Lightroom e a suíte ArtCraft, mesmo método | Apache-2.0 |
+| [SRE-Bench (Columbia)](https://daplab.cs.columbia.edu/projects/sre-bench/) | Benchmark de agentes em engenharia reversa de binários protegidos | — |
 
-## Os casos que mostram o que dêÂ¡ pra fazer
+## Os casos que mostram o que dá pra fazer
 
-- **Cofre fechado:** um app compilado sem nomes de funêÂ§êÂ£o (242+ funêÂ§êÂµes `FUN_ê¢â¬Â¦`). O agente achou a funêÂ§êÂ£o certa em poucas chamadas, recuperou as 3 regras do cêÂ³digo de desbloqueio e escreveu um gerador de cêÂ³digos. O cofre abriu.
-- **DX-Ball (anos 90):** 528 funêÂ§êÂµes candidatas, 283 jêÂ¡ reescritas, **140 idêÂªnticas byte a byte** ao original (22.674 bytes). O cêÂ¡lculo do som esquerda/direita passou em 3.205 testes contra o x86 original. Ciclo: rastrear no Ghidra ê¢â â escrever em C ê¢â â compilar com o Visual C++ 4 ê¢â â comparar.
-- **Fone de ouvido:** um usuêÂ¡rio criou, em ~30 min de idas e vindas, um app prêÂ³prio de um botêÂ£o para ligar a reduêÂ§êÂ£o de vento, no lugar do app oficial.
-- **Notion:** o agente seguiu o "copiar e colar" do app atêÂ© o processo principal do Electron e o formato da êÂ¡rea de transferêÂªncia.
-- **PhotoCraft:** outro caminho, sem olhar o binêÂ¡rio: documentaêÂ§êÂ£o pêÂºblica + testes contra o Photoshop. Ainda em alfa, com recursos faltando.
+- **Cofre fechado:** um app compilado sem nomes de função (242+ funções `FUN_…`). O agente achou a função certa em poucas chamadas, recuperou as 3 regras do código de desbloqueio e escreveu um gerador de códigos. O cofre abriu.
+- **DX-Ball (anos 90):** 528 funções candidatas, 283 já reescritas, **140 idênticas byte a byte** ao original (22.674 bytes). O cálculo do som esquerda/direita passou em 3.205 testes contra o x86 original. Ciclo: rastrear no Ghidra → escrever em C → compilar com o Visual C++ 4 → comparar.
+- **Fone de ouvido:** um usuário criou, em ~30 min de idas e vindas, um app próprio de um botão para ligar a redução de vento, no lugar do app oficial.
+- **Notion:** o agente seguiu o "copiar e colar" do app até o processo principal do Electron e o formato da área de transferência.
+- **PhotoCraft:** outro caminho, sem olhar o binário: documentação pública + testes contra o Photoshop. Ainda em alfa, com recursos faltando.
 
-## Como comeêÂ§ar
+## Como começar
 
 ```bash
 # precisa de Node.js 22.19+, 24.11+ ou 26+
 npx rea-agents setup          # mostra o plano, faz backup da config e pergunta antes
-rea doctor --client claude_code --json   # confere sêÂ³ o que a sua tarefa precisa
+rea doctor --client claude_code --json   # confere só o que a sua tarefa precisa
 ```
 
-O teste mais barato, sem Ghidra nem MCP, êÂ© a anêÂ¡lise estêÂ¡tica de um app Electron:
+O teste mais barato, sem Ghidra nem MCP, é a análise estática de um app Electron:
 
 ```bash
 npx -y rea-agents@latest analyze-javascript-application /caminho/absoluto/do/app.asar --json
 ```
 
-Para binêÂ¡rios nativos (Mac, Windows, Linux) êÂ© preciso um descompilador instalado: Ghidra (grêÂ¡tis), Hopper ou IDA.
+Para binários nativos (Mac, Windows, Linux) é preciso um descompilador instalado: Ghidra (grátis), Hopper ou IDA.
 
-**Quer fazer a sua prêÂ³pria versêÂ£o de um app?** Veja o roteiro [Como reconstruir um app com o REA](pratica/RECONSTRUIR.md): escolher o alvo (o que êÂ© local vem, o que êÂ© nuvem nêÂ£o), montar o ambiente, entender antes de construir, iterar nos detalhes e ir alêÂ©m do original.
+**Quer fazer a sua própria versão de um app?** Veja o roteiro [Como reconstruir um app com o REA](pratica/RECONSTRUIR.md): escolher o alvo (o que é local vem, o que é nuvem não), montar o ambiente, entender antes de construir, iterar nos detalhes e ir além do original.
 
-## Vale a pena? AvaliaêÂ§êÂ£o
+## Vale a pena? Avaliação
 
-**êÅ¡til de verdade para:**
+**Útil de verdade para:**
 
-- **Desenvolvedores** que querem entender como um app muito bom resolve busca, sincronizaêÂ§êÂ£o ou êÂ¡rea de transferêÂªncia, e fazer a prêÂ³pria versêÂ£o.
-- **SeguranêÂ§a e privacidade:** auditar os apps instalados na sua mêÂ¡quina e ver o que eles mandam pra fora.
-- **Recuperar lêÂ³gica** de um programa seu cujo cêÂ³digo se perdeu.
-- **Estudo, CTF e preservaêÂ§êÂ£o** de software antigo (jogos, sistemas legados).
-- **Quem constrêÂ³i ferramentas para LLM:** o formato de resposta do REA (evidêÂªncia êÂ· mapa êÂ· limites êÂ· desconhecidos) êÂ© um bom modelo para qualquer agente.
+- **Desenvolvedores** que querem entender como um app muito bom resolve busca, sincronização ou área de transferência, e fazer a própria versão.
+- **Segurança e privacidade:** auditar os apps instalados na sua máquina e ver o que eles mandam pra fora.
+- **Recuperar lógica** de um programa seu cujo código se perdeu.
+- **Estudo, CTF e preservação** de software antigo (jogos, sistemas legados).
+- **Quem constrói ferramentas para LLM:** o formato de resposta do REA (evidência · mapa · limites · desconhecidos) é um bom modelo para qualquer agente.
 
-**NêÂ£o êÂ© para:**
+**Não é para:**
 
-- Leigos sem terminal: exige Node, linha de comando e paciêÂªncia com versêÂµes que mudam todo dia (5.0 ê¢â â 6.3 em trêÂªs dias).
-- Copiar o produto de um concorrente: êÂ© arriscado juridicamente e perde o ponto. Entenda a ideia e faêÂ§a melhor.
-- Programas muito protegidos (VMProtect, ofuscaêÂ§êÂ£o pesada) ou cuja lêÂ³gica roda no servidor: aêÂ­ o REA ajuda pouco. O resultado tambêÂ©m depende muito do modelo de IA usado.
+- Leigos sem terminal: exige Node, linha de comando e paciência com versões que mudam todo dia (5.0 → 6.3 em três dias).
+- Copiar o produto de um concorrente: é arriscado juridicamente e perde o ponto. Entenda a ideia e faça melhor.
+- Programas muito protegidos (VMProtect, ofuscação pesada) ou cuja lógica roda no servidor: aí o REA ajuda pouco. O resultado também depende muito do modelo de IA usado.
 
 ### Reteste na 6.4.0 (12/10/2026)
 
-O mesmo app Electron que travou na 6.3.0 terminou em **94,5 s** na 6.4.0, com pico de 1,26 GB: 202 arquivos JS lidos, 0 falhas, 13.500 achados. O arquivo que travava guardou os fatos estêÂ¡ticos e o resto virou limitaêÂ§êÂ£o declarada. Rodamos isolado (HOME de teste, teto de memêÂ³ria e de tempo) com `--max-heap-mb 1024 --analysis-timeout-ms 60000`. Detalhes e o comando no [guia](https://linnoff88-dev.github.io/arckhe-/guia/#teste64).
+O mesmo app Electron que travou na 6.3.0 terminou em **94,5 s** na 6.4.0, com pico de 1,26 GB: 202 arquivos JS lidos, 0 falhas, 13.500 achados. O arquivo que travava guardou os fatos estáticos e o resto virou limitação declarada. Rodamos isolado (HOME de teste, teto de memória e de tempo) com `--max-heap-mb 1024 --analysis-timeout-ms 60000`. Detalhes e o comando no [guia](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/#teste64).
 
 ### Teste feito aqui (10/10/2026)
 
-Rodamos o REA 6.3.0 (`analyze-javascript-application`, sem Ghidra e sem MCP) num servidor Linux ARM. **Funcionou** num app Node nosso (97 arquivos, 3,5 MB): em 20 s e 1,3 GB de RAM devolveu um grafo com 2.109 nêÂ³s e 3.104 ligaêÂ§êÂµes, 2.508 achados e 5 limitaêÂ§êÂµes declaradas, sem executar o app. **Travou** em dois alvos que tinham um êÂºnico arquivo JS gigante (o bundle de um app Electron instalado e o `typescript/_tsc.js`, de 6 MB): ficou a 100% de CPU por mais de 20 min no mesmo arquivo, ignorou o SIGTERM e sêÂ³ parou com `kill -9`. ConclusêÂ£o: funciona bem em projetos de tamanho normal; em apps grandes, rode com teto de tempo (`timeout -s KILL`) e sem `node_modules`. O JSON completo êÂ© enorme (241 MB aqui): no dia a dia, deixe o agente consultar pelo MCP em vez de ler o arquivo inteiro.
+Rodamos o REA 6.3.0 (`analyze-javascript-application`, sem Ghidra e sem MCP) num servidor Linux ARM. **Funcionou** num app Node nosso (97 arquivos, 3,5 MB): em 20 s e 1,3 GB de RAM devolveu um grafo com 2.109 nós e 3.104 ligações, 2.508 achados e 5 limitações declaradas, sem executar o app. **Travou** em dois alvos que tinham um único arquivo JS gigante (o bundle de um app Electron instalado e o `typescript/_tsc.js`, de 6 MB): ficou a 100% de CPU por mais de 20 min no mesmo arquivo, ignorou o SIGTERM e só parou com `kill -9`. Conclusão: funciona bem em projetos de tamanho normal; em apps grandes, rode com teto de tempo (`timeout -s KILL`) e sem `node_modules`. O JSON completo é enorme (241 MB aqui): no dia a dia, deixe o agente consultar pelo MCP em vez de ler o arquivo inteiro.
 
 ## Cuidados
 
-1. **Lei e licenêÂ§a:** muitas licenêÂ§as proêÂ­bem engenharia reversa; quebrar proteêÂ§êÂ£o contra cêÂ³pia êÂ© outro problema. Terreno seguro: programas seus, cêÂ³digo aberto, desafios de seguranêÂ§a e o que vocêÂª tem autorizaêÂ§êÂ£o para testar.
-2. **NêÂ£o êÂ© sandbox:** se o REA executar o alvo, ele roda com as suas permissêÂµes. Um binêÂ¡rio estranho pode esconder instruêÂ§êÂµes para enganar o agente. Use mêÂ¡quina isolada e mantenha as aprovaêÂ§êÂµes do agente ligadas.
+1. **Lei e licença:** muitas licenças proíbem engenharia reversa; quebrar proteção contra cópia é outro problema. Terreno seguro: programas seus, código aberto, desafios de segurança e o que você tem autorização para testar.
+2. **Não é sandbox:** se o REA executar o alvo, ele roda com as suas permissões. Um binário estranho pode esconder instruções para enganar o agente. Use máquina isolada e mantenha as aprovações do agente ligadas.
 3. **Muda todo dia:** atualize (`rea update` ou `npx rea-agents@latest setup`) antes de abrir um problema.
 
 ---
 
-Mais conteêÂºdo aberto e gratuito em **[ARCKHÉ AI](https://ARCKHÉ AI)**.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Mais conteúdo aberto e gratuito em **[https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa)**.
