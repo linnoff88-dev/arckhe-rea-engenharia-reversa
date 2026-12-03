@@ -132,4 +132,4 @@ Para muitos apps de desktop antigos, o **software deixa de ser a barreira**. O q
 
 ---
 
-Mais conteúdo aberto e gratuito em **[ARCKHÉ AI](https://ARCKHÉ AI)**.
+Mais conteúdo aberto e gratuito em **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)**.

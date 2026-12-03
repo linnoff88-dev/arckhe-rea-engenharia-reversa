@@ -102,4 +102,4 @@ Corrimos REA 6.3.0 (`analyze-javascript-application`, sin Ghidra y sin MCP) en u
 
 ---
 
-Más contenido abierto y gratuito en **[ARCKHÉ AI](https://ARCKHÉ AI)**.
+Más contenido abierto y gratuito en **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)**.
