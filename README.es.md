@@ -1,6 +1,6 @@
 # rea-engenharia-reversa
 
-[![Ingeniería inversa con IA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/es/)
+[![Ingeniería inversa con IA](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/)](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/es/)
 
 **[🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md) · 🇪🇸 Español**
 
@@ -8,10 +8,10 @@ Guía en español sobre **REA (Reverse Engineer Anything)**, la herramienta abie
 
 ## 🎬 Video
 
-- **[Lee la app, no el servidor](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/arckhe-/videos/#servidor)**: por qué REA lee la app del banco pero no toca tu cuenta, qué se filtra y la regla (1m36, en portugués) · [short](https://www.youtube.com/shorts/Wz1XZyEyFI8)
-- **[REA por dentro (técnico)](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/arckhe-/videos/#tecnico)**: por qué funciona, arquitectura, evidencia, la prueba antes y después en 6.4.0 y los límites.
-- **[REA en la práctica](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/arckhe-/videos/#na-pratica)**: clona una app en 4 pasos (2 min) · [reel](https://www.youtube.com/shorts/B9D1phZJXWM)
-- **[REA, la IA que hace ingeniería inversa](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/arckhe-/videos/#completo)** (6 min, capítulos y subtítulos)
+- **[Lee la app, no el servidor](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/)**: por qué REA lee la app del banco pero no toca tu cuenta, qué se filtra y la regla (1m36, en portugués) · [short](https://www.youtube.com/shorts/Wz1XZyEyFI8)
+- **[REA por dentro (técnico)](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/)**: por qué funciona, arquitectura, evidencia, la prueba antes y después en 6.4.0 y los límites.
+- **[REA en la práctica](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/)**: clona una app en 4 pasos (2 min) · [reel](https://www.youtube.com/shorts/B9D1phZJXWM)
+- **[REA, la IA que hace ingeniería inversa](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/)** (6 min, capítulos y subtítulos)
 - En YouTube: [clona la app que usas](https://www.youtube.com/watch?v=dwxV0xXdElk) · [¿recrea casi cualquier app?](https://www.youtube.com/watch?v=QQFhiUch0kk) · reels [1](https://www.youtube.com/shorts/eTgtEf5bnvU) [2](https://www.youtube.com/shorts/Hlmma9RB-UM) [3](https://www.youtube.com/shorts/HwbWFVrWC4w) [4](https://www.youtube.com/shorts/QWLSY0LfUAY)
 
 Todos los videos están en portugués.

@@ -1,6 +1,6 @@
 # rea-engenharia-reversa
 
-[![Reverse engineering with AI](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/en/)
+[![Reverse engineering with AI](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/)](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/en/)
 
 **[🇧🇷 Português](README.md) · 🇺🇸 English · [🇪🇸 Español](README.es.md)**
 
@@ -8,10 +8,10 @@ A guide in English about **REA (Reverse Engineer Anything)**, the open tool that
 
 ## 🎬 Video
 
-- **[It reads the app, not the server](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/arckhe-/videos/#servidor)**: why REA can read your bank app but not touch your account, what leaks, and the rule (1m36, Portuguese) · [short](https://www.youtube.com/shorts/Wz1XZyEyFI8)
-- **[Inside REA (technical)](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/arckhe-/videos/#tecnico)**: why it works, architecture, evidence, the before/after test on 6.4.0 and the limits.
-- **[REA in practice](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/arckhe-/videos/#na-pratica)**: clone an app in 4 steps (2 min) · [reel](https://www.youtube.com/shorts/B9D1phZJXWM)
-- **[REA, the AI that does reverse engineering](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/arckhe-/videos/#completo)** (6 min, chapters and subtitles)
+- **[It reads the app, not the server](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/)**: why REA can read your bank app but not touch your account, what leaks, and the rule (1m36, Portuguese) · [short](https://www.youtube.com/shorts/Wz1XZyEyFI8)
+- **[Inside REA (technical)](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/)**: why it works, architecture, evidence, the before/after test on 6.4.0 and the limits.
+- **[REA in practice](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/)**: clone an app in 4 steps (2 min) · [reel](https://www.youtube.com/shorts/B9D1phZJXWM)
+- **[REA, the AI that does reverse engineering](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/)** (6 min, chapters and subtitles)
 - On YouTube: [clone the app you use](https://www.youtube.com/watch?v=dwxV0xXdElk) · [rebuilds almost any app?](https://www.youtube.com/watch?v=QQFhiUch0kk) · reels [1](https://www.youtube.com/shorts/eTgtEf5bnvU) [2](https://www.youtube.com/shorts/Hlmma9RB-UM) [3](https://www.youtube.com/shorts/HwbWFVrWC4w) [4](https://www.youtube.com/shorts/QWLSY0LfUAY)
 
 All videos are in Portuguese.
