@@ -88,7 +88,7 @@ For native binaries (Mac, Windows, Linux) you need an installed decompiler: Ghid
 
 ### Retest on 6.4.0 (Oct 12, 2026)
 
-The same Electron app that hung on 6.3.0 finished in **94.5 s** on 6.4.0, peaking at 1.26 GB: 202 JS files read, 0 failures, 13,500 findings. The file that used to hang kept its static facts and the rest became a declared limitation. We ran it isolated (test HOME, memory and time limits) with `--max-heap-mb 1024 --analysis-timeout-ms 60000`. Details and the command in the [guide](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/en/#teste64).
+The same Electron app that hung on 6.3.0 finished in **94.5 s** on 6.4.0, peaking at 1.26 GB: 202 JS files read, 0 failures, 13,500 findings. The file that used to hang kept its static facts and the rest became a declared limitation. We ran it isolated (test HOME, memory and time limits) with `--max-heap-mb 1024 --analysis-timeout-ms 60000`. Details and the command in the [guide](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/en/#teste64/).
 
 ### Test run here (10/10/2026)
 

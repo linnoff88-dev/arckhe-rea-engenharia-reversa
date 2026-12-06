@@ -88,7 +88,7 @@ Para binarios nativos (Mac, Windows, Linux) hace falta un descompilador instalad
 
 ### Nueva prueba en 6.4.0 (12/10/2026)
 
-La misma app Electron que se trabó en 6.3.0 terminó en **94,5 s** en 6.4.0, con un pico de 1,26 GB: 202 archivos JS leídos, 0 fallas, 13.500 hallazgos. El archivo que se trababa conservó sus hechos estáticos y el resto quedó como limitación declarada. Lo corrimos aislado (HOME de prueba, límite de memoria y de tiempo) con `--max-heap-mb 1024 --analysis-timeout-ms 60000`. Detalles y el comando en la [guía](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/es/#teste64).
+La misma app Electron que se trabó en 6.3.0 terminó en **94,5 s** en 6.4.0, con un pico de 1,26 GB: 202 archivos JS leídos, 0 fallas, 13.500 hallazgos. El archivo que se trababa conservó sus hechos estáticos y el resto quedó como limitación declarada. Lo corrimos aislado (HOME de prueba, límite de memoria y de tiempo) con `--max-heap-mb 1024 --analysis-timeout-ms 60000`. Detalles y el comando en la [guía](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/es/#teste64/).
 
 ### Prueba hecha aquí (10/10/2026)
 

@@ -8,10 +8,10 @@ Guia em português sobre o **REA (Reverse Engineer Anything)**, a ferramenta abe
 
 ## 🎬 Vídeo
 
-- **[Lê o app, não o servidor](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/videos/#servidor)**: por que o REA lê o app do banco e não mexe na conta, o que vaza e a regra (1min36) · [reel](https://www.youtube.com/shorts/Wz1XZyEyFI8)
-- **[REA por dentro (técnico)](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/videos/#tecnico)**: por que funciona, arquitetura, evidência, o teste antes e depois na 6.4.0 e os limites.
-- **[REA na prática](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/videos/#na-pratica)**: clone um app em 4 passos (2 min) · [reel](https://www.youtube.com/shorts/B9D1phZJXWM)
-- **[REA, a IA que faz engenharia reversa](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/videos/#completo)** (6 min, capítulos e legendas)
+- **[Lê o app, não o servidor](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/videos/#servidor/)**: por que o REA lê o app do banco e não mexe na conta, o que vaza e a regra (1min36) · [reel](https://www.youtube.com/shorts/Wz1XZyEyFI8)
+- **[REA por dentro (técnico)](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/videos/#tecnico/)**: por que funciona, arquitetura, evidência, o teste antes e depois na 6.4.0 e os limites.
+- **[REA na prática](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/videos/#na-pratica/)**: clone um app em 4 passos (2 min) · [reel](https://www.youtube.com/shorts/B9D1phZJXWM)
+- **[REA, a IA que faz engenharia reversa](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/videos/#completo/)** (6 min, capítulos e legendas)
 - No YouTube: [dá pra clonar o app que você usa](https://www.youtube.com/watch?v=dwxV0xXdElk) · [recria quase qualquer app?](https://www.youtube.com/watch?v=QQFhiUch0kk) · reels [1](https://www.youtube.com/shorts/eTgtEf5bnvU) [2](https://www.youtube.com/shorts/Hlmma9RB-UM) [3](https://www.youtube.com/shorts/HwbWFVrWC4w) [4](https://www.youtube.com/shorts/QWLSY0LfUAY)
 
 ## 📖 Guia de uso
@@ -86,7 +86,7 @@ Para binários nativos (Mac, Windows, Linux) é preciso um descompilador instala
 
 ### Reteste na 6.4.0 (12/10/2026)
 
-O mesmo app Electron que travou na 6.3.0 terminou em **94,5 s** na 6.4.0, com pico de 1,26 GB: 202 arquivos JS lidos, 0 falhas, 13.500 achados. O arquivo que travava guardou os fatos estáticos e o resto virou limitação declarada. Rodamos isolado (HOME de teste, teto de memória e de tempo) com `--max-heap-mb 1024 --analysis-timeout-ms 60000`. Detalhes e o comando no [guia](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/#teste64).
+O mesmo app Electron que travou na 6.3.0 terminou em **94,5 s** na 6.4.0, com pico de 1,26 GB: 202 arquivos JS lidos, 0 falhas, 13.500 achados. O arquivo que travava guardou os fatos estáticos e o resto virou limitação declarada. Rodamos isolado (HOME de teste, teto de memória e de tempo) com `--max-heap-mb 1024 --analysis-timeout-ms 60000`. Detalhes e o comando no [guia](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/#teste64/).
 
 ### Teste feito aqui (10/10/2026)
 
@@ -100,4 +100,4 @@ Rodamos o REA 6.3.0 (`analyze-javascript-application`, sem Ghidra e sem MCP) num
 
 ---
 
-Mais conteúdo aberto e gratuito em **[https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa)**.
+Mais conteúdo aberto e gratuito em **[https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/)**.
