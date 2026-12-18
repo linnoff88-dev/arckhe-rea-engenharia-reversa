@@ -100,4 +100,4 @@ Rodamos o REA 6.3.0 (`analyze-javascript-application`, sem Ghidra e sem MCP) num
 
 ---
 
-Mais conteúdo aberto e gratuito em **[https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/)**.
+Mais conteúdo aberto e gratuito em **[https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/)**.
